@@ -35,6 +35,7 @@
 - [データソース台帳](docs/data-sources.md) — 各レイヤーの入手先・ライセンス・更新頻度
 - [アーキテクチャ](docs/architecture.md) — システム構成案
 - [スコアモデル](docs/scoring-model.md) — オフグリッド耐性スコアの定義（草案）
+- [仮説と検証ケース](docs/hypotheses.md) — モデルが再現すべき実例（睦沢町/長南町の自然実験ほか）
 - [中立性ポリシー](docs/neutrality.md) — このリポジトリが守る原則
 - [ロードマップ](docs/roadmap.md) — フェーズ計画
 

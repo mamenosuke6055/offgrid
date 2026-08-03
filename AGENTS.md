@@ -36,6 +36,7 @@
 | [docs/data-sources.md](docs/data-sources.md) | データソース台帳（追加時は必ず更新） |
 | [docs/architecture.md](docs/architecture.md) | パイプライン構成・技術選定・設計方針 |
 | [docs/scoring-model.md](docs/scoring-model.md) | 耐性スコアの数理モデル（草案） |
+| [docs/hypotheses.md](docs/hypotheses.md) | 検証可能な仮説と正解アンカー（バックテストの合格基準） |
 | [docs/neutrality.md](docs/neutrality.md) | 中立性ポリシー（絶対規則） |
 | [docs/roadmap.md](docs/roadmap.md) | フェーズ計画と進捗チェックリスト |
 
