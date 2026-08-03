@@ -7,7 +7,7 @@
 
 - [x] リポジトリ初期化・ドキュメント基盤
 - [ ] データソース台帳のライセンス確認（「要確認」を潰す）
-- [ ] GitHub 公開（リポジトリ作成・push）
+- [x] GitHub 公開（https://github.com/mamenosuke6055/offgrid）
 
 ## Phase 1: 最初のレイヤーを 1 本通す
 
