@@ -1,0 +1,25 @@
+# 生データ（scripts/fetch で再取得可能にする）
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 環境変数・秘密情報
+.env
+.env.*
